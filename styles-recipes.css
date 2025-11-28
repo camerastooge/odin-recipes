@@ -1,0 +1,46 @@
+/* stylesheet for odin recipes */
+
+* {
+    box-sizing: border-box;
+    font-family: "Times New Roman", Times, serif;
+}
+
+body {
+    background-color:rgb(218,198,188);
+    padding: 25px;
+}
+
+ul {
+    padding: 10px;
+    margin: 10px;
+}
+
+img {
+    width: 300px;
+    height: auto;
+}
+
+.large-title,
+.medium-title {
+    padding: 0px auto;
+    font-family: Verdana, sans-serif;
+    text-align: center;
+}
+
+.large-title {
+    font-size: 50px;
+    font-weight: bolder;
+}
+
+.medium-title {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.link-text {
+    font-family: "Times New Roman", Georgia, Lucida, serif;
+    font-size: 25px;
+    font-weight: bold;
+    text-align: left;
+    padding: 3px;
+}
